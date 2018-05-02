@@ -20,7 +20,7 @@
 
 ## Here are the models / applications done so far:
 
-- Artificial Neural Net for text classification task - ANN built from scratch - Wiki Page
+- Artificial Neural Net for text classification task - ANN built from scratch - [WIki Page.](https://github.com/suyashdamle/deep_learning_projects/wiki/ANN_text_classification)
 - ANN for handwritten digit classification - also done from scratch - modified the previous architecture -Wiki Page
 - ANN for handwritten digit classification using TensorFlow - Wiki Page
 
