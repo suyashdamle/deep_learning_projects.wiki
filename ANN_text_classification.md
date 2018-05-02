@@ -6,6 +6,8 @@
 
 And, I would keep providing justifications and usage of each line as we go along - so, you don't need to know too much :) 
 
+***
+
 **Some important things to study before we start off:**
  - I have implemented the network with the following architecture:
 
@@ -17,11 +19,9 @@ And, I would keep providing justifications and usage of each line as we go along
 
 
 
-
-
-
-
 &nbsp;
+
+***
 
 Over the course of this code, I would describe my code for a basic feed-forward Neural Network. We would try and keep it as generic as possible. This helps in 2 ways:
  - we could experiment with the models without having to change much of the code, and,
