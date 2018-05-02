@@ -8,7 +8,7 @@
 &nbsp;
 &nbsp;
 
-##About this Repo:
+## About this Repo:
  - All projects here are coded in python and most involve TensorFlow
  - Most of them are coded in as generic a way as possible, to allow easy change of parameters and experiment with the models
  - A few involve coding of neural nets right FROM SCRATCH
@@ -18,7 +18,7 @@
 
 &nbsp;
 
-##Here are the models / applications done so far:
+## Here are the models / applications done so far:
 
 - Artificial Neural Net for text classification task - ANN built from scratch - Wiki Page
 - ANN for handwritten digit classification - also done from scratch - modified the previous architecture -Wiki Page
